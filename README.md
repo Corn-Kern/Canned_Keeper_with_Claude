@@ -12,7 +12,7 @@ Barcodes don't contain expiration dates, so the date is always entered by hand.
 
 The camera needs an `https` address. GitHub Pages is free and provides one:
 
-1. Create a repository on GitHub and upload everything in this folder, with `index.html` at the top level.
+1. Create a repository on GitHub and upload every file in this folder. They all belong at the top level, with no subfolders.
 2. Open **Settings > Pages**. Under **Build and deployment**, choose **Deploy from a branch**, then `main` and `/ (root)`, and save.
 3. After a minute or two, open the address GitHub shows.
 
@@ -31,11 +31,11 @@ There is no build step. Edit the files and publish. **After every change, raise 
 
 | File | What it holds |
 |---|---|
-| `js/config.js` | The 30-day window and the TheMealDB key |
-| `js/recipe-data.js` | Built-in recipes |
-| `js/ingredients.js` | Which product names count as which ingredient |
-| `js/match.js` | How recipes are ranked |
-| `js/scanner.js` | Camera and barcode reading |
+| `config.js` | The 30-day window and the TheMealDB key |
+| `recipe-data.js` | Built-in recipes |
+| `ingredients.js` | Which product names count as which ingredient |
+| `match.js` | How recipes are ranked |
+| `scanner.js` | Camera and barcode reading |
 
 Run it on a computer with `npm start`, then open `http://localhost:8080`. Run the logic tests with `npm test`.
 
@@ -43,5 +43,5 @@ Run it on a computer with `npm start`, then open `http://localhost:8080`. Run th
 
 - Product data: [Open Food Facts](https://world.openfoodfacts.org), Open Database License
 - Online recipes: [TheMealDB](https://www.themealdb.com). The included key `1` is for development and education. Get your own key before releasing in an app store.
-- Barcode reading: [zxing-wasm](https://github.com/Sec-ant/zxing-wasm), MIT (`vendor/ZXING-WASM-LICENSE`), built on ZXing-C++, Apache 2.0
-- Barlow typeface, SIL Open Font License (`fonts/OFL-LICENSE`)
+- Barcode reading: [zxing-wasm](https://github.com/Sec-ant/zxing-wasm), MIT (`ZXING-WASM-LICENSE`), built on ZXing-C++, Apache 2.0
+- Barlow typeface, SIL Open Font License (`OFL-LICENSE`)

@@ -8,9 +8,9 @@ let loading;
 export function loadReader() {
   return (loading ??= new Promise((resolve, reject) => {
     const s = document.createElement('script');
-    s.src = new URL('../vendor/zxing-reader.js', import.meta.url).href;
+    s.src = new URL('./zxing-reader.js', import.meta.url).href;
     s.onload = () => {
-      const wasm = new URL('../vendor/zxing_reader.wasm', import.meta.url).href;
+      const wasm = new URL('./zxing_reader.wasm', import.meta.url).href;
       globalThis.ZXingWASM.prepareZXingModule({ overrides: { locateFile: (p) => (p.endsWith('.wasm') ? wasm : p) }, fireImmediately: true })
         .then(() => resolve(globalThis.ZXingWASM), reject);
     };

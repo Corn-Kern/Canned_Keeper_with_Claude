@@ -1,12 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { daysUntil, fromParts, formatDate, isIsoDate } from '../js/dates.js';
-import { normalize, expandUpcE } from '../js/barcode.js';
-import { guessIngredient, INGREDIENTS } from '../js/ingredients.js';
-import { expiring, shelf, stock, takeCans, findBatch } from '../js/model.js';
-import { rankRecipes, mergeSearches } from '../js/match.js';
-import { RECIPES } from '../js/recipe-data.js';
-import { makeBackup, readBackup } from '../js/backup.js';
+import { daysUntil, fromParts, formatDate, isIsoDate } from './dates.js';
+import { normalize, expandUpcE } from './barcode.js';
+import { guessIngredient, INGREDIENTS } from './ingredients.js';
+import { expiring, shelf, stock, takeCans, findBatch } from './model.js';
+import { rankRecipes, mergeSearches } from './match.js';
+import { RECIPES } from './recipe-data.js';
+import { makeBackup, readBackup } from './backup.js';
 
 const today = '2026-12-28';
 const P = (id, ingredient, name = id) => ({ id, code: '', name, brand: '', ingredient });
