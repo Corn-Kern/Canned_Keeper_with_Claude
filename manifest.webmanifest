@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "CanKeeper",
+  "short_name": "CanKeeper",
+  "description": "Scan your canned goods, see what expires next, and cook it in time.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#dfe6e8",
+  "theme_color": "#dfe6e8",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
